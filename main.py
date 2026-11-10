@@ -116,6 +116,8 @@ def generate_mock_pdf(country, number, source):
     try:
         from fpdf import FPDF
         
+import utils.transport
+import utils.session
         # Create directory if it doesn't exist
         output_dir = 'output'
         os.makedirs(output_dir, exist_ok=True)
